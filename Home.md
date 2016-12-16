@@ -23,11 +23,11 @@ Change the .bashrc file of both computers,
 add the following lines to establish who is the master:
 [Using static IP is suggested to speed up the connection when you start]
 
-Network creation with your pc (<your IP>) and the other pc (<other IP>).
+Network creation with your pc (your IP) and the other pc (other IP).
 "
- - export ROS_IP= <your IP>
- - export ROS_HOSTNAME= <your IP>
- - export ROS_MASTER_URI=http://<other IP>:11311
+ - export ROS_IP= your IP
+ - export ROS_HOSTNAME= your IP
+ - export ROS_MASTER_URI=http://other IP:11311
  - echo *ROS_HOSTNAME: *$ROS_HOSTNAME
  - echo *ROS_IP: *$ROS_IP
  - echo *ROS_MASTER_URI *$ROS_MASTER_URI
