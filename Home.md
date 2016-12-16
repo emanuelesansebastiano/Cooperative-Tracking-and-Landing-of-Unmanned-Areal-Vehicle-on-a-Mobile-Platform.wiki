@@ -28,7 +28,6 @@ Network creation with your pc (<your IP>) and the other pc (<other IP>).
  - export ROS_IP= <your IP>
  - export ROS_HOSTNAME= <your IP>
  - export ROS_MASTER_URI=http://<other IP>:11311
-
  - echo *ROS_HOSTNAME: *$ROS_HOSTNAME
  - echo *ROS_IP: *$ROS_IP
  - echo *ROS_MASTER_URI *$ROS_MASTER_URI
