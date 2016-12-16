@@ -46,7 +46,6 @@ Run on your computer different terminals:
  - rosrun move_coop_pkg turtlebot_controller.py
  - rosrun move_coop_pkg parrot_controller.py
  - rosrun move_coop_pkg key_commander.py
-
  - call the service 'Trim' to stabilize the Parrot
 
 In the '__key_commander__' window there are all the instructions to start the protocol.
